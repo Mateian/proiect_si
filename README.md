@@ -99,10 +99,6 @@ Contributing
 
 Open issues for bugs or feature requests. Create PRs from a feature branch; describe hardware used and test steps.
 
-License
-
-This repository has no license file. Add an appropriate open-source license (for example, MIT) before public distribution.
-
 Contact
 
 Open an issue in this repository for questions, bug reports, or feature requests.
